@@ -1,0 +1,18 @@
+[bank.modules]
+accounts = bank_modules.accounts:module
+analytics = bank_modules.analytics:module
+audit_log = bank_modules.audit_log:module
+auth = bank_modules.auth:module
+bonus_points = bank_modules.bonus_points:module
+deposits = bank_modules.deposits:module
+fees = bank_modules.fees:module
+fraud_control = bank_modules.fraud_control:module
+limits = bank_modules.limits:module
+notifications = bank_modules.notifications:module
+persistence = bank_modules.persistence:module
+reports = bank_modules.reports:module
+transfers = bank_modules.transfers:module
+withdrawals = bank_modules.withdrawals:module
+
+[console_scripts]
+bank = host.main:main

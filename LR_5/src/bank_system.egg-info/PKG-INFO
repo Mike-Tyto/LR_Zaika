@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: bank-system
+Version: 0.1.0
+Summary: Modular bank system (lab)
+Requires-Python: >=3.11
+Requires-Dist: pydantic>=2.6

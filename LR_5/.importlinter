@@ -1,0 +1,11 @@
+[importlinter]
+root_package = src
+
+[importlinter:contract:core-is-independent]
+name = core не импортирует bank_modules
+type = forbidden
+source_modules =
+    core
+forbidden_modules =
+    bank_modules
+    host

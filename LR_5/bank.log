@@ -1,0 +1,68 @@
+2026-11-19 13:21:06,584 INFO     core.loader               init module: persistence
+2026-11-19 13:21:06,585 INFO     bank_modules.persistence  Persistence backend = memory
+2026-11-19 13:21:06,585 INFO     core.loader               init module: notifications
+2026-11-19 13:21:06,585 INFO     core.loader               init module: auth
+2026-11-19 13:21:06,585 INFO     core.loader               init module: accounts
+2026-11-19 13:21:06,586 INFO     core.loader               init module: deposits
+2026-11-19 13:21:06,586 INFO     core.loader               init module: withdrawals
+2026-11-19 13:21:06,586 INFO     core.loader               init module: transfers
+2026-11-19 13:21:06,586 INFO     core.loader               init module: reports
+2026-11-19 13:21:06,586 INFO     core.loader               init module: limits
+2026-11-19 13:21:06,586 INFO     bank_modules.limits       limits: daily=100000.00, monthly=1000000.00
+2026-11-19 13:21:06,587 INFO     core.loader               init module: fees
+2026-11-19 13:21:06,587 INFO     bank_modules.fees         fees: percent=0.50%, min=1.00
+2026-11-19 13:21:06,587 INFO     core.loader               init module: fraud_control
+2026-11-19 13:21:06,587 INFO     bank_modules.fraud_control fraud_control: max_single=50000.00, max_per_min=5
+2026-11-19 13:21:06,587 INFO     core.loader               init module: bonus_points
+2026-11-19 13:21:06,588 INFO     core.loader               init module: audit_log
+2026-11-19 13:21:06,588 INFO     core.loader               init module: analytics
+2026-11-19 13:21:44,603 INFO     bank_modules.notifications NOTIFY user=5bc777a8-3759-42ac-a94f-570226971afa | Добро пожаловать, alice!
+2026-11-19 13:21:44,603 INFO     bank_modules.audit_log    AUDIT user.registered: {'user_id': '5bc777a8-3759-42ac-a94f-570226971afa', 'login': 'alice', 'role': 'client'}
+2026-11-19 13:21:54,569 INFO     bank_modules.audit_log    AUDIT user.logged_in: {'user_id': '5bc777a8-3759-42ac-a94f-570226971afa', 'ts': datetime.datetime(2026, 11, 19, 10, 21, 54, 562937, tzinfo=datetime.timezone.utc)}
+2026-11-19 13:22:02,243 INFO     bank_modules.notifications NOTIFY user=5bc777a8-3759-42ac-a94f-570226971afa | Открыт счёт ac431e50 (current, RUB)
+2026-11-19 13:22:02,243 INFO     bank_modules.audit_log    AUDIT account.opened: {'account_id': 'ac431e50', 'owner_id': '5bc777a8-3759-42ac-a94f-570226971afa', 'type': 'current', 'currency': 'RUB'}
+2026-11-19 13:22:28,068 INFO     bank_modules.notifications NOTIFY user=ac431e50 | Пополнение 5000.0 на счёт ac431e50
+2026-11-19 13:22:28,068 INFO     bank_modules.bonus_points bonus ac431e50 += 50.00
+2026-11-19 13:22:28,069 INFO     bank_modules.audit_log    AUDIT money.deposited: {'operation_id': '8a6219dc-0a50-48d7-b062-cabd9c983935', 'account_id': 'ac431e50', 'amount': 5000.0, 'currency': 'RUB', 'ts': datetime.datetime(2026, 11, 19, 10, 22, 28, 68829, tzinfo=datetime.timezone.utc)}
+2026-11-19 13:22:37,394 INFO     bank_modules.notifications NOTIFY user=5bc777a8-3759-42ac-a94f-570226971afa | Открыт счёт f8ef8dfb (current, RUB)
+2026-11-19 13:22:37,394 INFO     bank_modules.audit_log    AUDIT account.opened: {'account_id': 'f8ef8dfb', 'owner_id': '5bc777a8-3759-42ac-a94f-570226971afa', 'type': 'current', 'currency': 'RUB'}
+2026-12-03 15:13:25,981 INFO     core.loader               init module: persistence
+2026-12-03 15:13:25,982 INFO     bank_modules.persistence  Persistence backend = memory
+2026-12-03 15:13:25,982 INFO     core.loader               init module: notifications
+2026-12-03 15:13:25,982 INFO     core.loader               init module: auth
+2026-12-03 15:13:25,982 INFO     core.loader               init module: accounts
+2026-12-03 15:13:25,983 INFO     core.loader               init module: deposits
+2026-12-03 15:13:25,983 INFO     core.loader               init module: withdrawals
+2026-12-03 15:13:25,983 INFO     core.loader               init module: transfers
+2026-12-03 15:13:25,983 INFO     core.loader               init module: reports
+2026-12-03 15:13:25,983 INFO     core.loader               init module: limits
+2026-12-03 15:13:25,984 INFO     bank_modules.limits       limits: daily=100000.00, monthly=1000000.00
+2026-12-03 15:13:25,984 INFO     core.loader               init module: fees
+2026-12-03 15:13:25,984 INFO     bank_modules.fees         fees: percent=0.50%, min=1.00
+2026-12-03 15:13:25,984 INFO     core.loader               init module: fraud_control
+2026-12-03 15:13:25,984 INFO     bank_modules.fraud_control fraud_control: max_single=50000.00, max_per_min=5
+2026-12-03 15:13:25,985 INFO     core.loader               init module: bonus_points
+2026-12-03 15:13:25,985 INFO     core.loader               init module: audit_log
+2026-12-03 15:13:25,985 INFO     core.loader               init module: analytics
+2026-12-03 15:13:54,870 INFO     bank_modules.notifications NOTIFY user=04b0ca0f-cbbf-4360-b99d-4d7f25bcc369 | Добро пожаловать, alice!
+2026-12-03 15:13:54,870 INFO     bank_modules.audit_log    AUDIT user.registered: {'user_id': '04b0ca0f-cbbf-4360-b99d-4d7f25bcc369', 'login': 'alice', 'role': 'client'}
+2026-12-03 15:14:03,102 INFO     bank_modules.audit_log    AUDIT user.logged_in: {'user_id': '04b0ca0f-cbbf-4360-b99d-4d7f25bcc369', 'ts': datetime.datetime(2026, 12, 3, 12, 14, 3, 102173, tzinfo=datetime.timezone.utc)}
+2026-12-03 15:14:21,820 INFO     bank_modules.notifications NOTIFY user=04b0ca0f-cbbf-4360-b99d-4d7f25bcc369 | Открыт счёт c7dc3951 (current, RUB)
+2026-12-03 15:14:21,820 INFO     bank_modules.audit_log    AUDIT account.opened: {'account_id': 'c7dc3951', 'owner_id': '04b0ca0f-cbbf-4360-b99d-4d7f25bcc369', 'type': 'current', 'currency': 'RUB'}
+2026-12-03 15:14:38,591 INFO     bank_modules.notifications NOTIFY user=c7dc3951 | Пополнение 5000.0 на счёт c7dc3951
+2026-12-03 15:14:38,591 INFO     bank_modules.bonus_points bonus c7dc3951 += 50.00
+2026-12-03 15:14:38,592 INFO     bank_modules.audit_log    AUDIT money.deposited: {'operation_id': '4fe52948-4999-4532-a675-74fe14e5e8ac', 'account_id': 'c7dc3951', 'amount': 5000.0, 'currency': 'RUB', 'ts': datetime.datetime(2026, 12, 3, 12, 14, 38, 590235, tzinfo=datetime.timezone.utc)}
+2026-12-03 15:14:48,217 INFO     bank_modules.notifications NOTIFY user=04b0ca0f-cbbf-4360-b99d-4d7f25bcc369 | Открыт счёт 54eaa7d1 (current, RUB)
+2026-12-03 15:14:48,217 INFO     bank_modules.audit_log    AUDIT account.opened: {'account_id': '54eaa7d1', 'owner_id': '04b0ca0f-cbbf-4360-b99d-4d7f25bcc369', 'type': 'current', 'currency': 'RUB'}
+2026-12-03 15:17:51,602 ERROR    core.cli                  Ошибка команды transfer
+Traceback (most recent call last):
+  File "C:\Users\4842394\OneDrive\Рабочий стол\Мага\LR_Zaika\LR_5\src\core\cli.py", line 39, in dispatch
+    handler(args)
+  File "C:\Users\4842394\OneDrive\Рабочий стол\Мага\LR_Zaika\LR_5\src\bank_modules\transfers\__init__.py", line 62, in cmd_transfer
+    accounts.credit(to_acc, amount)
+  File "C:\Users\4842394\OneDrive\Рабочий стол\Мага\LR_Zaika\LR_5\src\bank_modules\accounts\__init__.py", line 60, in credit
+    acc = self._require(account_id)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\4842394\OneDrive\Рабочий стол\Мага\LR_Zaika\LR_5\src\bank_modules\accounts\__init__.py", line 22, in _require
+    raise OperationRejected(f"Счёт {account_id} не найден")
+core.events.OperationRejected: Счёт c7dc3952 не найден

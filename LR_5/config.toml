@@ -1,0 +1,33 @@
+[logging]
+level = "INFO"
+file = "bank.log"
+format = "%(asctime)s %(levelname)-8s %(name)-25s %(message)s"
+
+[modules]
+order = [
+    "persistence", "notifications", "auth", "accounts",
+    "deposits", "withdrawals", "transfers", "reports",
+    "limits", "fees", "fraud_control", "bonus_points",
+    "audit_log", "analytics",
+]
+
+[persistence]
+backend = "memory"
+path = "bank_data.json"
+
+[fees]
+transfer_percent = 0.5
+withdrawal_percent = 0.3
+min_fee = 1.0
+
+[limits]
+daily_limit = 100000.0
+monthly_limit = 1000000.0
+
+[fraud_control]
+max_single_operation = 50000.0
+max_operations_per_minute = 5
+
+[bonus_points]
+deposit_rate = 0.01
+transfer_rate = 0.005
